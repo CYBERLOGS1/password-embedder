@@ -2,6 +2,12 @@
 
 Encrypts a message or password and hides it inside an image (PNG) or audio file (WAV), using a Rich terminal dashboard with a live progress bar and an animated ASCII padlock (open → working → locked/open).
 
+<img width="1364" height="533" alt="Screenshot 2026-07-10 092800" src="https://github.com/user-attachments/assets/cf61ceb2-931b-4905-8784-8fc00867d0d0" />
+
+<img width="1365" height="678" alt="Screenshot 2026-07-10 092846" src="https://github.com/user-attachments/assets/583d5990-1585-4353-8418-e38d4977d493" />
+
+<img width="1365" height="643" alt="Screenshot 2026-07-10 092928" src="https://github.com/user-attachments/assets/086933c3-011b-4d1f-89f1-e5ea345371a2" />
+
 ## How it works
 
 - **Encryption**: your secret is encrypted with **Fernet (AES-128-CBC + HMAC)**. The key is derived from your passphrase with **PBKDF2-HMAC-SHA256** (390,000 iterations) and a random 16-byte salt, so the same passphrase never produces the same key twice.
